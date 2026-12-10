@@ -866,7 +866,7 @@
 "Porque elimina por completo cualquier posibilidad de sesgo de género o racial sin necesidad de revisión."
 ],
 "correct_answer": "Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
-"explanation": "En el apartado de ética y sesgos de la IA, el temario indica que el sesgo de la "estandarización" —dar siempre la respuesta más probable— es el más peligroso porque, al entrenarse futuras versiones con información generada por la propia IA, puede generar errores casi imperceptibles y afectar la creatividad o innovación.",
+"explanation": "En el apartado de ética y sesgos de la IA, el temario indica que el sesgo de la estandarización —dar siempre la respuesta más probable— es el más peligroso porque, al entrenarse futuras versiones con información generada por la propia IA, puede generar errores casi imperceptibles y afectar la creatividad o innovación.",
 "meta": {
 "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
 "original_question_number": 6,
