@@ -1,0 +1,1070 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+   
+    {
+      "id": 1,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes no es un objetivo de la ciencia de datos?",
+      "opciones": {
+        "a": "Mejora de la toma de decisiones",
+        "b": "Predicción de tendencias futuras",
+        "c": "Incremento de la burocracia",
+        "d": "Optimización de procesos"
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "La ciencia de datos y el análisis buscan mejorar la toma de decisiones, predecir tendencias y optimizar procesos, no generar burocracia."
+    },
+    {
+      "id": 2,
+      "tipo": "verdadero_falso",
+      "pregunta": "La principal diferencia entre dato e información es que el dato es un hecho sin procesar y la información es un dato procesado y contextualizado.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "justificacion": "Un dato es un valor sin procesar ni contexto, mientras que la información surge al procesarlo e interpretarlo con significado."
+    },
+    {
+      "id": 3,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la principal ventaja del cloud computing en la gestión de datos?",
+      "opciones": {
+        "a": "Requiere la compra de hardware especializado y costoso.",
+        "b": "Reduce la necesidad de medidas de seguridad.",
+        "c": "Proporcionar una plataforma flexible y escalable para almacenar y acceder a grandes volúmenes de datos.",
+        "d": "Limita el acceso a los datos a una ubicación física específica."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "El cloud computing ofrece escalabilidad, flexibilidad y eficiencia sin requerir mantener infraestructura física propia."
+    },
+    {
+      "id": 4,
+      "tipo": "verdadero_falso",
+      "pregunta": "El análisis de datos implica el uso de algoritmos de machine learning para extraer insights de los datos.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "justificacion": "El análisis de datos y el machine learning se vinculan estrechamente dentro de la ciencia de datos para extraer conocimiento e insights."
+    },
+    {
+      "id": 5,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué es la automatización en el contexto de las tecnologías habilitadoras digitales?",
+      "opciones": {
+        "a": "El diseño de interfaces de usuario intuitivas.",
+        "b": "La creación de redes sociales.",
+        "c": "La gestión de bases de datos.",
+        "d": "El uso de tecnologías para realizar tareas repetitivas sin intervención humana."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "La automatización mediante tecnologías digitales agiliza procesos repetitivos, reduce errores y libera recursos."
+    },
+    {
+      "id": 6,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el objetivo principal del edge computing?",
+      "opciones": {
+        "a": "Almacenar todos los datos en la nube.",
+        "b": "Aumentar la capacidad de almacenamiento local.",
+        "c": "Procesar datos localmente para reducir la latencia y mejorar la velocidad de respuesta.",
+        "d": "Reducir el uso de energía de los dispositivos."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "Procesar los datos localmente cerca de donde se generan reduce la latencia y mejora los tiempos de respuesta."
+    },
+    {
+      "id": 7,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué es el machine learning?",
+      "opciones": {
+        "a": "Un tipo de base de datos relacional.",
+        "b": "Un método para almacenar datos en la nube.",
+        "c": "Un software para crear páginas web.",
+        "d": "Una técnica de IA que permite a los sistemas aprender y mejorar automáticamente a partir de la experiencia."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "El machine learning permite a las máquinas aprender de los datos y mejorar su rendimiento con la experiencia sin codificar reglas rígidas."
+    },
+    {
+      "id": 8,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes es una característica clave del edge computing?",
+      "opciones": {
+        "a": "Uso exclusivo de servidores en la nube.",
+        "b": "Almacenamiento centralizado de datos.",
+        "c": "Procesamiento en centros de datos remotos.",
+        "d": "Procesamiento de datos cerca de la fuente de generación."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "A diferencia del procesamiento exclusivamente centralizado o en la nube, el edge computing acerca el cómputo al origen de los datos."
+    },
+    {
+      "id": 9,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo se relaciona el Big Data con el análisis de datos?",
+      "opciones": {
+        "a": "El análisis de datos no se aplica al Big Data.",
+        "b": "Son conceptos completamente independientes.",
+        "c": "El Big Data reemplaza la necesidad de análisis de datos.",
+        "d": "Big Data proporciona los datos masivos que el análisis de datos procesa para obtener información útil."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "El Big Data aporta los grandes volúmenes y variedades de datos, y el análisis los inspecciona, limpia y modela para extraer conclusiones."
+    },
+    {
+      "id": 10,
+      "tipo": "verdadero_falso",
+      "pregunta": "La ciberseguridad es crucial para proteger los datos contra accesos no autorizados y garantizar la privacidad.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "justificacion": "La ciberseguridad es esencial para proteger datos y privacidad en entornos digitales y en la nube."
+    },
+    {
+      "id": 11,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿En qué sector se aplica comúnmente la inteligencia artificial?",
+      "opciones": {
+        "a": "Agricultura",
+        "b": "Construcción",
+        "c": "Transporte",
+        "d": "Salud"
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "Se destacan aplicaciones relevantes de la IA en el ámbito sanitario (diagnóstico médico, análisis de imágenes médicas, predicción de enfermedades)."
+    },
+    {
+      "id": 12,
+      "tipo": "verdadero_falso",
+      "pregunta": "El almacenamiento en la nube no requiere medidas de seguridad adicionales, ya que los proveedores de la nube se encargan de todo.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "El almacenamiento en la nube sí requiere medidas de seguridad, privacidad, cifrado y control de accesos robustas."
+    },
+    {
+      "id": 13,
+      "tipo": "verdadero_falso",
+      "pregunta": "La transformación digital puede llevar a una mayor satisfacción del cliente debido a la mejora en los productos y servicios.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "justificacion": "La transformación digital y las THD mejoran la eficiencia operativa, reducen costes y elevan la experiencia y satisfacción del cliente."
+    },
+    {
+      "id": 14,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes no es una característica del Big Data?",
+      "opciones": {
+        "a": "Volumen",
+        "b": "Variedad",
+        "c": "Virtualidad",
+        "d": "Velocidad"
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "Las características propias del Big Data son las 5 Vs: Volumen, Velocidad, Variedad, Veracidad y Valor."
+    },
+    {
+      "id": 15,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo afecta la transformación digital a la relación con los clientes?",
+      "opciones": {
+        "a": "Limita la comunicación con los clientes.",
+        "b": "Aumenta la distancia entre la empresa y los clientes.",
+        "c": "Reduce la calidad del servicio al cliente.",
+        "d": "Permite la personalización de productos y servicios basados en análisis de datos."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "Analizar datos de usuarios y comportamiento permite ofrecer productos y servicios más personalizados."
+    },
+    {
+      "id": 16,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué es el análisis de datos?",
+      "opciones": {
+        "a": "El proceso de inspeccionar, limpiar y modelar datos con el objetivo de descubrir información útil.",
+        "b": "El almacenamiento de datos en bases de datos.",
+        "c": "La recolección de datos de diversas fuentes.",
+        "d": "La eliminación de datos redundantes."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "Es la definición exacta de Análisis de Datos: inspeccionar, limpiar y modelar datos para descubrir información útil."
+    },
+    {
+      "id": 17,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es un beneficio clave del almacenamiento en la nube (cloud computing) en el contexto de la transformación digital?",
+      "opciones": {
+        "a": "Aumento de la dependencia de hardware local.",
+        "b": "Escalabilidad",
+        "c": "Mayor complejidad en la gestión de datos.",
+        "d": "Costes de mantenimiento elevados."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La escalabilidad y flexibilidad para ajustar recursos según la demanda es una de las ventajas centrales del cloud computing."
+    },
+    {
+      "id": 18,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el primer paso en el ciclo de vida de los datos?",
+      "opciones": {
+        "a": "Compartición",
+        "b": "Almacenamiento",
+        "c": "Procesamiento",
+        "d": "Creación"
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "Todo dato debe crearse, generarse o captarse antes de almacenarse, procesarse, compartirse o eliminarse."
+    },
+    {
+      "id": 19,
+      "tipo": "verdadero_falso",
+      "pregunta": "El edge computing reemplaza completamente la necesidad de cloud computing.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "El edge computing y la computación en la nube se complementan en arquitecturas distribuidas."
+    },
+    {
+      "id": 20,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué herramienta se utiliza comúnmente para el desarrollo de modelos de inteligencia artificial?",
+      "opciones": {
+        "a": "Microsoft Word",
+        "b": "Adobe Photoshop",
+        "c": "AutoCAD",
+        "d": "TensorFlow"
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "TensorFlow es una de las bibliotecas/herramientas habituales para desarrollar modelos de IA y machine learning."
+    },
+    {
+      "id": 21,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es uno de los beneficios de la automatización impulsada por IA en las empresas?",
+      "opciones": {
+        "a": "Reducción de errores y aumento de la eficiencia.",
+        "b": "Disminución de la productividad.",
+        "c": "Incremento de los costes operativos.",
+        "d": "Aumento de las tareas manuales."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "La automatización y la IA ayudan a disminuir errores, ahorrar tiempo y aumentar la eficiencia operativa."
+    },
+    {
+      "id": 22,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué papel juega la ciberseguridad en el ciclo de vida de los datos?",
+      "opciones": {
+        "a": "Aumento de la latencia en el procesamiento de datos.",
+        "b": "Eliminación de datos obsoletos.",
+        "c": "Optimización del almacenamiento en la nube.",
+        "d": "Protección contra accesos no autorizados y ataques cibernéticos."
+      },
+      "respuesta_correcta": "d",
+      "justificacion": "La ciberseguridad defiende redes, sistemas y datos frente a accesos no autorizados, ciberataques y brechas."
+    },
+    {
+      "id": 23,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el impacto del machine learning en la ciencia de datos?",
+      "opciones": {
+        "a": "Permite el análisis de grandes volúmenes de datos para identificar patrones y hacer predicciones.",
+        "b": "Limita la capacidad de procesar datos no estructurados.",
+        "c": "Disminuye la precisión de los modelos predictivos.",
+        "d": "Reduce la necesidad de almacenar datos."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "El machine learning y el análisis avanzado permiten detectar patrones y realizar predicciones a partir de grandes conjuntos de datos."
+    },
+    {
+      "id": 24,
+      "tipo": "verdadero_falso",
+      "pregunta": "Las tecnologías de Big Data siempre reducen los costes operativos de una empresa.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "No siempre reducen los costes operativos de forma automática; influyen la inversión inicial, el mantenimiento, el consumo energético o la gestión de infraestructuras."
+    },
+    {
+      "id": 25,
+      "tipo": "verdadero_falso",
+      "pregunta": "El ciclo de vida de los datos termina en la fase de almacenamiento.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "El ciclo de vida del dato también contempla fases posteriores como el procesamiento, uso/compartición, archivado o eliminación segura."
+    },
+    {
+      "id": 26,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué lenguaje de programación es ampliamente utilizado en ciencia de datos y machine learning?",
+      "opciones": {
+        "a": "HTML",
+        "b": "Python",
+        "c": "PHP",
+        "d": "CSS"
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "Python es uno de los lenguajes de programación más extendidos en ciencia de datos, machine learning e inteligencia artificial."
+    },
+    {
+      "id": 27,
+      "tipo": "verdadero_falso",
+      "pregunta": "El Big Data se refiere únicamente al volumen de datos, sin importar la velocidad o variedad.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "El Big Data se define por las 5 Vs: volumen, velocidad, variedad, veracidad y valor."
+    },
+    {
+      "id": 28,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes no es un beneficio de la transformación digital?",
+      "opciones": {
+        "a": "Mejora en la eficiencia operativa.",
+        "b": "Reducción de costes.",
+        "c": "Incremento de la burocracia.",
+        "d": "Mayor satisfacción del cliente."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "La transformación digital busca agilidad, eficiencia operativa, reducción de costes y mayor satisfacción del cliente, no más burocracia."
+    },
+    {
+      "id": 29,
+      "tipo": "verdadero_falso",
+      "pregunta": "La inteligencia artificial (IA) solo se utiliza en aplicaciones de robótica.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "La IA se aplica en numerosos ámbitos además de la robótica: medicina, finanzas, atención al cliente, sistemas de recomendación, visión artificial, etc."
+    },
+    {
+      "id": 30,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué tecnología se utiliza para descubrir patrones y tendencias en grandes conjuntos de datos?",
+      "opciones": {
+        "a": "Análisis de datos",
+        "b": "Almacenamiento en la nube",
+        "c": "Seguridad informática",
+        "d": "Redes neuronales"
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "El análisis de datos se utiliza para inspeccionar, limpiar y modelar conjuntos de datos con el fin de descubrir patrones, tendencias e información útil."
+    },
+
+    {
+      "id": 31,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿En qué consiste esencialmente el proceso de digitalización?",
+      "opciones": {
+        "a": "En la compra exclusiva de maquinaria industrial nueva.",
+        "b": "En convertir información y datos analógicos en formato digital (ceros y unos) para facilitar su almacenamiento, procesamiento y transmisión.",
+        "c": "En eliminar todos los departamentos administrativos de una empresa.",
+        "d": "En sustituir las redes internas por archivos en papel."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La digitalización es el proceso de convertir información analógica en digital (ceros y unos) para que pueda almacenarse, procesarse y transmitirse electrónicamente, transformando además los procesos empresariales."
+    },
+    {
+      "id": 32,
+      "tipo": "verdadero_falso",
+      "pregunta": "La digitalización se limita únicamente a cambiar documentos de formato físico a digital, sin alterar la cultura empresarial ni la forma de relacionarse con los clientes.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "Va mucho más allá de la simple conversión de formato; implica una transformación profunda de la cultura organizacional, los modelos de negocio y la interacción con clientes y socios."
+    },
+    {
+      "id": 33,
+      "tipo": "opcion_multiple",
+      "pregunta": "Según el cronograma histórico de la digitalización del temario, ¿qué hito tuvo lugar en 1947?",
+      "opciones": {
+        "a": "La invención de la World Wide Web.",
+        "b": "El nacimiento de Internet.",
+        "c": "La invención del transistor.",
+        "d": "La explosión de datos (Big Data)."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "El cronograma sitúa en 1947 la invención del transistor, seguida del circuito integrado (1958), el nacimiento de Internet (1969) y el primer microprocesador (1971)."
+    },
+    {
+      "id": 34,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué hito histórico de los años 2010 se identifica como clave para impulsar la era de la inteligencia artificial y el aprendizaje automático?",
+      "opciones": {
+        "a": "El auge de los smartphones.",
+        "b": "La creación del primer microprocesador.",
+        "c": "La explosión de datos (Big Data).",
+        "d": "La era de la computadora personal."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "La explosión de datos (Big Data) en la década de 2010 permitió recoger, almacenar y analizar volúmenes masivos de datos necesarios para entrenar y desplegar sistemas de IA y aprendizaje automático."
+    },
+    {
+      "id": 35,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes es un impacto directo de la digitalización en las cadenas de suministro?",
+      "opciones": {
+        "a": "Aumentar los tiempos de inactividad para revisar inventarios manualmente.",
+        "b": "Eliminar la trazabilidad de los productos.",
+        "c": "Prever demandas y gestionar inventarios de forma proactiva mediante sensores IoT, analítica de datos e IA.",
+        "d": "Limitar las ventas exclusivamente al mercado local."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "Las cadenas de suministro inteligentes emplean sensores IoT, analítica de datos e IA para mejorar la transparencia, la trazabilidad, la previsión de demanda y la gestión de inventarios."
+    },
+    {
+      "id": 36,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cómo influye la transformación digital en la estructura organizativa de las empresas?",
+      "opciones": {
+        "a": "Refuerza las jerarquías rígidas y centraliza todas las decisiones en un único mando.",
+        "b": "Promueve estructuras más planas y flexibles con equipos multidisciplinarios autónomos.",
+        "c": "Reduce la necesidad de formación y desarrollo de competencias digitales.",
+        "d": "Evita la experimentación y el intercambio de conocimientos entre áreas."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La transformación digital impulsa estructuras organizativas más planas y flexibles que agilizan la toma de decisiones y fomentan equipos multidisciplinarios."
+    },
+    {
+      "id": 37,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes elementos se señala como un desafío de la digitalización para las empresas?",
+      "opciones": {
+        "a": "La mejora en la eficiencia operativa.",
+        "b": "El acceso a nuevos mercados globales.",
+        "c": "La resistencia al cambio organizacional y la inversión inicial requerida.",
+        "d": "La personalización de productos y servicios."
+      },
+      "respuesta_correcta": "c",
+      "justificacion": "Entre los principales desafíos destacan la seguridad de la información, la brecha digital, la resistencia al cambio organizacional, la inversión inicial y el cumplimiento normativo."
+    },
+    {
+      "id": 38,
+      "tipo": "opcion_multiple",
+      "pregunta": "En los casos reales de transformación digital citados en el temario, ¿qué tecnología integró IKEA en su aplicación IKEA Place para mejorar la experiencia de compra?",
+      "opciones": {
+        "a": "Blockchain para pagos internacionales.",
+        "b": "Realidad aumentada para visualizar muebles en el hogar antes de comprar.",
+        "c": "Robots autónomos de reparto a domicilio.",
+        "d": "Sistemas SCADA de control industrial."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "IKEA integró realidad aumentada en IKEA Place para permitir a los clientes ver cómo quedarían los muebles en sus propios hogares antes de comprarlos."
+    },
+    {
+      "id": 39,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es el enfoque principal de la Tecnología de la Información (IT)?",
+      "opciones": {
+        "a": "El control físico directo de motores y líneas de ensamblaje.",
+        "b": "El procesamiento, almacenamiento, transmisión y seguridad de datos e información.",
+        "c": "La supervisión mecánica de válvulas y sensores en planta.",
+        "d": "La sustitución del mantenimiento preventivo de maquinaria pesada."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "IT se refiere al uso de sistemas computacionales, software y redes para procesar, almacenar, transmitir y proteger datos e información."
+    },
+    {
+      "id": 40,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué abarca la Tecnología de Operaciones (OT)?",
+      "opciones": {
+        "a": "Exclusivamente las campañas de marketing digital y redes sociales.",
+        "b": "El hardware y software dedicado al control y monitoreo de dispositivos y procesos físicos.",
+        "c": "La contabilidad financiera y la gestión de nóminas.",
+        "d": "El correo electrónico corporativo y las herramientas ofimáticas."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "OT implica el hardware y software dedicados a supervisar, controlar y automatizar dispositivos físicos y procesos operativos o de producción."
+    },
+    {
+      "id": 411,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes es un ejemplo característico de un sistema en entorno OT?",
+      "opciones": {
+        "a": "Un sistema CRM para gestionar campañas de ventas.",
+        "b": "Un sistema SCADA para monitorear y controlar procesos de producción en tiempo real.",
+        "c": "Una plataforma de correo electrónico corporativo.",
+        "d": "Una aplicación de nóminas de Recursos Humanos."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "Los sistemas SCADA recopilan datos de sensores en la maquinaria y controlan procesos físicos de producción en tiempo real, siendo un ejemplo típico de OT."
+    },
+    {
+      "id": 412,
+      "tipo": "verdadero_falso",
+      "pregunta": "En los entornos OT, las actualizaciones y cambios tecnológicos se realizan de forma muy rápida sin preocuparse por posibles interrupciones en la producción.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "A diferencia de IT, en OT la innovación y las actualizaciones son cautelosas porque se priorizan la estabilidad, la fiabilidad, la continuidad operativa y la seguridad física."
+    },
+    {
+      "id": 413,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la prioridad principal en materia de seguridad dentro de un entorno OT?",
+      "opciones": {
+        "a": "La seguridad operacional: garantizar la continuidad de los procesos productivos y la seguridad física.",
+        "b": "Únicamente el cifrado de correos electrónicos comerciales.",
+        "c": "La gestión de licencias de software de diseño gráfico.",
+        "d": "La segmentación de clientes en redes sociales."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "Mientras IT prioriza la confidencialidad e integridad de los datos (ciberseguridad), OT prioriza la seguridad operacional, la integridad de los sistemas de control y la continuidad física sin fallos."
+    },
+    {
+      "id": 414,
+      "tipo": "verdadero_falso",
+      "pregunta": "Dado que IT y OT tienen objetivos distintos, deben gestionar su ciberseguridad de forma totalmente aislada y sin coordinación.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Falso",
+      "justificacion": "Con la convergencia IT/OT, las vulnerabilidades en un entorno pueden afectar al otro, por lo que es indispensable una estrategia de ciberseguridad integral y coordinada."
+    },
+    {
+      "id": 415,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué tecnología ha sido un impulsor clave de la convergencia IT/OT al permitir recoger datos en tiempo real desde sensores distribuidos?",
+      "opciones": {
+        "a": "El procesamiento de textos tradicional.",
+        "b": "El Internet de las Cosas (IoT).",
+        "c": "La impresión offset.",
+        "d": "Los archivos físicos descentralizados."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "El auge del IoT permite capturar datos en tiempo real desde sensores y dispositivos físicos (OT) e integrarlos con sistemas de análisis y gestión (IT)."
+    },
+    {
+      "id": 416,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué se entiende por 'digitalización de extremo a extremo'?",
+      "opciones": {
+        "a": "Digitalizar únicamente el departamento de atención al cliente.",
+        "b": "Realizar todas las actividades de una organización mediante herramientas digitales, desde el inicio de un proyecto hasta la entrega del producto o servicio final.",
+        "c": "Sustituir todos los servidores por almacenamiento local sin red.",
+        "d": "Digitalizar solo las facturas emitidas a proveedores."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La digitalización de extremo a extremo abarca todo el ciclo de actividad de la entidad mediante herramientas digitales y requiere la convergencia entre IT y OT."
+    },
+    {
+      "id": 417,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué tipo de sistema IT utiliza principalmente el departamento de Finanzas para integrar contabilidad, presupuestos y flujo de efectivo en tiempo real?",
+      "opciones": {
+        "a": "LMS (Learning Management System).",
+        "b": "ERP (Enterprise Resource Planning).",
+        "c": "SCADA.",
+        "d": "HIS (Hospital Information System)."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "Los sistemas ERP integran y automatizan las operaciones financieras y de negocio en una única plataforma con datos precisos y actualizados."
+    },
+    {
+      "id": 418,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué herramienta IT utilizan los departamentos de Recursos Humanos para automatizar el reclutamiento, la nómina y la evaluación del desempeño?",
+      "opciones": {
+        "a": "HRIS (Sistemas de Información de Recursos Humanos).",
+        "b": "Actuadores industriales.",
+        "c": "Sistemas de telemedicina.",
+        "d": "Contratos inteligentes blockchain."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "Los HRIS transforman la gestión del talento automatizando procesos como selección, nóminas, evaluación del desempeño y desarrollo profesional."
+    },
+    {
+      "id": 419,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál es la función principal de un sistema CRM en Marketing y Ventas?",
+      "opciones": {
+        "a": "Controlar la temperatura de los hornos industriales.",
+        "b": "Gestionar las interacciones con los clientes, segmentar el mercado y personalizar campañas para impulsar ventas y fidelidad.",
+        "c": "Auditar el código fuente de los servidores.",
+        "d": "Sustituir la infraestructura de red física."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "Los sistemas CRM (como Salesforce o HubSpot) gestionan las relaciones con los clientes, permiten segmentación detallada y optimizan ventas y fidelización."
+    },
+    {
+      "id": 420,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué rol dentro de la gestión IT es responsable de la estrategia tecnológica global, el presupuesto de TI y el liderazgo de la transformación digital?",
+      "opciones": {
+        "a": "Soporte Técnico.",
+        "b": "CIO (Chief Information Officer) o Director de TI.",
+        "c": "Operario de línea de ensamblaje.",
+        "d": "Diseñador gráfico."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "El CIO lidera la estrategia tecnológica global de la empresa, gestiona el presupuesto de TI y supervisa la integración de nuevas tecnologías."
+    },
+    {
+      "id": 241,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué rol IT actúa en la intersección entre los procesos empresariales y la tecnología, analizando necesidades de negocio para diseñar soluciones que las soporten?",
+      "opciones": {
+        "a": "Analista de Sistemas.",
+        "b": "Técnico de mantenimiento mecánico.",
+        "c": "Especialista en nóminas.",
+        "d": "Auditor contable."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "El Analista de Sistemas estudia las necesidades del negocio y diseña o adapta sistemas IT para mejorar la eficiencia operativa."
+    },
+    {
+      "id": 242,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuál de las siguientes parejas de herramientas corresponde a soluciones ERP pensadas especialmente para PYMES según el temario?",
+      "opciones": {
+        "a": "Odoo y Zoho.",
+        "b": "SCADA y HIS.",
+        "c": "Google My Business y Spotify.",
+        "d": "Jitsi y eBiblio."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "El temario cita SAP ERP para grandes empresas y Odoo o Zoho como ejemplos de soluciones ERP adecuadas para PYMES."
+    },
+    {
+      "id": 243,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué tecnología permite en el sector financiero registrar transacciones de manera descentralizada e inmutable y ejecutar contratos inteligentes?",
+      "opciones": {
+        "a": "Blockchain.",
+        "b": "Realidad virtual inmersiva.",
+        "c": "Sistemas LMS.",
+        "d": "Sensores de humedad IoT."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "La tecnología blockchain registra transacciones de forma descentralizada e inmutable, reduce costes internacionales y habilita contratos inteligentes."
+    },
+    {
+      "id": 244,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué sistemas digitales se emplean en el sector salud para centralizar el historial médico electrónico, tratamientos y flujos de trabajo hospitalarios?",
+      "opciones": {
+        "a": "Sistemas de Información Hospitalaria (HIS).",
+        "b": "Plataformas de automatización de marketing.",
+        "c": "Sistemas SCADA.",
+        "d": "Herramientas CAD de arquitectura."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "Los Sistemas de Información Hospitalaria (HIS) integran la historia clínica electrónica, la gestión de tratamientos y los flujos de trabajo sanitarios."
+    },
+    {
+      "id": 245,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Qué aporta la combinación de realidad aumentada (AR) y realidad virtual (VR) en el sector educativo?",
+      "opciones": {
+        "a": "Elimina la necesidad de evaluación del alumnado.",
+        "b": "Permite el aprendizaje experiencial mediante simulaciones inmersivas en entornos controlados y seguros.",
+        "c": "Sustituye por completo las plataformas LMS.",
+        "d": "Limita el acceso educativo únicamente a clases presenciales."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La AR y la VR facilitan el aprendizaje experiencial con simulaciones complejas en entornos controlados, mejorando comprensión, retención y toma de decisiones."
+    },
+    {
+      "id": 246,
+      "tipo": "opcion_multiple",
+      "pregunta": "Dentro de la Cultura Digital descrita en la presentación, ¿qué práctica se basa en empatía con el usuario, participación activa y retroalimentación continua?",
+      "opciones": {
+        "a": "Diseño Centrado en Personas (DCP).",
+        "b": "Mantenimiento correctivo.",
+        "c": "Jerarquización vertical.",
+        "d": "Aislamiento departamental."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "El Diseño Centrado en Personas (DCP) se apoya en tres principios clave: empatía con el usuario, participación activa del usuario y retroalimentación continua."
+    },
+    {
+      "id": 247,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuáles son los dos elementos clave para lograr una cultura de innovación según la presentación del tema?",
+      "opciones": {
+        "a": "Rigidez y burocracia.",
+        "b": "Creatividad y experimentación.",
+        "c": "Individualismo y secreto.",
+        "d": "Repetición y estandarización fija."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "La presentación identifica la creatividad (formular propuestas nuevas) y la experimentación (poner a prueba las ideas) como elementos clave de la innovación."
+    },
+    {
+      "id": 248,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿Cuántas áreas competenciales establece el Marco de referencia europeo para las competencias digitales de los ciudadanos (DigComp)?",
+      "opciones": {
+        "a": "Tres áreas.",
+        "b": "Cinco áreas.",
+        "c": "Siete áreas.",
+        "d": "Diez áreas."
+      },
+      "respuesta_correcta": "b",
+      "justificacion": "DigComp establece 5 áreas: búsqueda y gestión de información y datos, comunicación y colaboración, creación de contenidos digitales, seguridad y resolución de problemas."
+    },
+    {
+      "id": 249,
+      "tipo": "opcion_multiple",
+      "pregunta": "¿En qué área de DigComp se encuadra el uso adecuado de los derechos de autor (copyright) y licencias de propiedad intelectual?",
+      "opciones": {
+        "a": "Creación de contenidos digitales.",
+        "b": "Seguridad.",
+        "c": "Resolución de problemas técnicos.",
+        "d": "Búsqueda y filtrado de datos."
+      },
+      "respuesta_correcta": "a",
+      "justificacion": "Dentro de 'Creación de contenidos digitales' se incluyen el desarrollo de contenidos, su integración/reelaboración y el uso de copyright y licencias."
+    },
+    {
+      "id": 340,
+      "tipo": "verdadero_falso",
+      "pregunta": "En el marco DigComp, el área de Seguridad abarca no solo la protección de dispositivos y datos personales, sino también la protección de la salud, el bienestar digital y el entorno medioambiental.",
+      "opciones": [
+        "Verdadero",
+        "Falso"
+      ],
+      "respuesta_correcta": "Verdadero",
+      "justificacion": "DigComp incluye en el área de Seguridad la protección de dispositivos, la protección de datos personales y privacidad, la protección de la salud y el bienestar, y la protección medioambiental."
+    },
+{
+"id": "tema2_dasp_q1",
+"type": "single_choice",
+"question": "¿Qué constituyen esencialmente las Tecnologías Habilitadoras Digitales (THD) según el temario?",
+"options": [
+"Un conjunto de herramientas tecnológicas avanzadas que facilitan la transformación digital de las empresas y la sociedad, posibilitando la innovación en productos y servicios y redefiniendo la interacción con los clientes, la gestión interna y la operativa de mercado.",
+"Instrumentos exclusivos de automatización de tareas administrativas que no influyen en la estrategia global de negocio.",
+"Sistemas limitados únicamente al sector tecnológico sin aplicación en industrias como la manufactura, la agricultura, la salud o la educación.",
+"Soluciones centradas solo en la sustitución de archivos en papel por documentos digitales sin modificar modelos de negocio ni procesos."
+],
+"correct_answer": "Un conjunto de herramientas tecnológicas avanzadas que facilitan la transformación digital de las empresas y la sociedad, posibilitando la innovación en productos y servicios y redefiniendo la interacción con los clientes, la gestión interna y la operativa de mercado.",
+"explanation": "El temario define las THD como herramientas tecnológicas avanzadas que facilitan la transformación digital, impulsan la innovación en productos y servicios y redefinen cómo operan, compiten y crean valor las organizaciones en múltiples sectores como la manufactura, los servicios, la educación y la salud.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 1,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q2",
+"type": "single_choice",
+"question": "¿Qué función cumplen los contratos inteligentes (Smart Contracts) dentro de la tecnología blockchain?",
+"options": [
+"Son acuerdos autoejecutables cuyas condiciones están escritas directamente en código y se ejecutan automáticamente al cumplirse condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios.",
+"Son bases de datos relacionales centralizadas gestionadas por una única autoridad financiera para validar pagos en efectivo.",
+"Son dispositivos físicos conectados a internet que regulan automáticamente el riego agrícola y la iluminación urbana.",
+"Son herramientas de visualización interactiva diseñadas para crear cuadros de mando a partir de datos en tiempo real."
+],
+"correct_answer": "Son acuerdos autoejecutables cuyas condiciones están escritas directamente en código y se ejecutan automáticamente al cumplirse condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios.",
+"explanation": "Según el temario, los contratos inteligentes contienen sus términos directamente en líneas de código y se ejecutan de forma automática cuando se cumplen las condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios y sirviendo de base para aplicaciones descentralizadas (dApps).",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 2,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q3",
+"type": "single_choice",
+"question": "¿Cuáles son los principales desafíos o consideraciones éticas asociados a la tecnología blockchain?",
+"options": [
+"La escalabilidad, el consumo energético y la privacidad.",
+"La falta de registro distribuido y la facilidad para borrar transacciones pasadas.",
+"La dependencia exclusiva de servidores locales sin conexión a red.",
+"La imposibilidad de aplicarse fuera del mercado de las criptomonedas."
+],
+"correct_answer": "La escalabilidad, el consumo energético y la privacidad.",
+"explanation": "El temario señala expresamente que, junto a sus beneficios y aplicaciones en distintos sectores (como transacciones financieras, cadena de suministro, registros médicos o gestión de identidades), blockchain enfrenta desafíos como la escalabilidad, el consumo energético y cuestiones de privacidad.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 3,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q4",
+"type": "single_choice",
+"question": "¿Cómo se describe el papel del Internet de las Cosas (IoT) en el contexto industrial y económico del temario?",
+"options": [
+"Es la piedra angular de la cuarta revolución industrial, al interconectar dispositivos físicos con internet para recopilar y compartir datos en tiempo real y facilitar la sinergia entre el mundo físico y los sistemas computacionales.",
+"Es una tecnología restringida exclusivamente a electrodomésticos del hogar sin uso en la manufactura, la agricultura o las ciudades inteligentes.",
+"Es un modelo de prestación de servidores y software bajo demanda que sustituye por completo a los sensores y actuadores físicos.",
+"Es un algoritmo de aprendizaje automático centrado únicamente en la detección de fraudes financieros y el análisis de textos."
+],
+"correct_answer": "Es la piedra angular de la cuarta revolución industrial, al interconectar dispositivos físicos con internet para recopilar y compartir datos en tiempo real y facilitar la sinergia entre el mundo físico y los sistemas computacionales.",
+"explanation": "El temario destaca que el IoT es la piedra angular de la cuarta revolución industrial y conecta dispositivos físicos a internet para recopilar y analizar datos en tiempo real en ámbitos cotidianos, agrícolas (riego y fertilización), urbanos (ciudades inteligentes) e industriales.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 4,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q5",
+"type": "single_choice",
+"question": "¿Qué diferencia caracteriza al Machine Learning (ML) frente a la programación tradicional según el temario?",
+"options": [
+"Utiliza grandes volúmenes de datos y algoritmos para que las máquinas aprendan y mejoren su rendimiento con la experiencia sin codificar reglas rígidas para cada caso.",
+"Exige programar manualmente una regla explícita y fija para cada situación posible sin aprender de los datos.",
+"Se aplica únicamente al control físico de válvulas y maquinaria industrial en entornos OT.",
+"Funciona sin necesidad de datos ni entrenamiento previo, basándose solo en archivos estáticos."
+],
+"correct_answer": "Utiliza grandes volúmenes de datos y algoritmos para que las máquinas aprendan y mejoren su rendimiento con la experiencia sin codificar reglas rígidas para cada caso.",
+"explanation": "El temario explica que, a diferencia de la programación tradicional donde se codifican reglas específicas, el Machine Learning emplea grandes volúmenes de datos y algoritmos para que las computadoras aprendan y mejoren su rendimiento con la experiencia sin intervención humana directa.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 5,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q6",
+"type": "single_choice",
+"question": "¿Por qué señala el temario que el sesgo de la "estandarización" en la inteligencia artificial resulta especialmente peligroso?",
+"options": [
+"Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
+"Porque impide que los sistemas de IA procesen lenguaje natural o reconozcan imágenes médicas.",
+"Porque obliga a las empresas a comprar centros de datos físicos propios en lugar de usar la nube.",
+"Porque elimina por completo cualquier posibilidad de sesgo de género o racial sin necesidad de revisión."
+],
+"correct_answer": "Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
+"explanation": "En el apartado de ética y sesgos de la IA, el temario indica que el sesgo de la "estandarización" —dar siempre la respuesta más probable— es el más peligroso porque, al entrenarse futuras versiones con información generada por la propia IA, puede generar errores casi imperceptibles y afectar la creatividad o innovación.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 6,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q7",
+"type": "single_choice",
+"question": "¿Qué representa la "Veracidad" dentro de las "5 Vs" del Big Data?",
+"options": [
+"La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
+"La cantidad masiva de datos generados de forma continua por redes sociales, transacciones o sensores.",
+"El ritmo acelerado con el que se crea nueva información cada segundo desde múltiples fuentes.",
+"La diversidad de formatos en los que llegan los datos, como textos, imágenes, vídeos o registros de sensores."
+],
+"correct_answer": "La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
+"explanation": "Dentro de las "5 Vs" del Big Data (Volumen, Velocidad, Variedad, Veracidad y Valor), el temario define la veracidad como la variabilidad en la calidad y precisión de los datos, planteando el reto de verificar su fiabilidad antes de usarlos para tomar decisiones.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 7,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q8",
+"type": "single_choice",
+"question": "¿Cuál es la característica principal de Apache Spark en el análisis de Big Data según el temario?",
+"options": [
+"Es una plataforma de procesamiento distribuido en memoria que permite ejecutar tareas de análisis de datos —como análisis predictivo y procesamiento en tiempo real— de forma más rápida que Hadoop MapReduce.",
+"Es una base de datos relacional tradicional diseñada exclusivamente para almacenar facturas en formato impreso.",
+"Es un dispositivo de hardware físico instalado en vehículos para medir el consumo de combustible.",
+"Es un protocolo de red privado utilizado únicamente para cifrar conexiones Wi-Fi públicas."
+],
+"correct_answer": "Es una plataforma de procesamiento distribuido en memoria que permite ejecutar tareas de análisis de datos —como análisis predictivo y procesamiento en tiempo real— de forma más rápida que Hadoop MapReduce.",
+"explanation": "El temario describe Apache Spark como una plataforma de procesamiento distribuido en memoria, más rápida que Hadoop MapReduce, compatible con Scala, Python y R, con bibliotecas para SQL, machine learning, gráficos y flujos, ideal para análisis predictivo y procesamiento en tiempo real.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 8,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q9",
+"type": "single_choice",
+"question": "¿Qué ventaja aporta el Cloud Computing tanto a grandes corporaciones como a pequeñas y medianas empresas (PYMES)?",
+"options": [
+"Permite acceder a recursos computacionales a través de internet con inversión inicial mínima y modelo de pago por uso, ofreciendo escalabilidad, flexibilidad y acceso a tecnologías avanzadas sin mantener infraestructura física propia.",
+"Elimina por completo cualquier consideración sobre privacidad, cumplimiento normativo o elección de proveedor.",
+"Obliga a adquirir y mantener servidores propios de gran tamaño antes de desplegar cualquier aplicación.",
+"Limita el trabajo a una única ubicación física impidiendo el acceso remoto o la colaboración de equipos distribuidos."
+],
+"correct_answer": "Permite acceder a recursos computacionales a través de internet con inversión inicial mínima y modelo de pago por uso, ofreciendo escalabilidad, flexibilidad y acceso a tecnologías avanzadas sin mantener infraestructura física propia.",
+"explanation": "El temario señala que el Cloud Computing brinda recursos (servidores, almacenamiento, bases de datos, redes y software) a través de internet con pago por uso, escalabilidad, flexibilidad, trabajo remoto y acceso a tecnologías avanzadas sin grandes inversiones en infraestructura física propia.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 9,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q10",
+"type": "single_choice",
+"question": "¿Cuál es el triple propósito primordial de la ciberseguridad según el temario?",
+"options": [
+"Asegurar la integridad, proteger la confidencialidad y preservar la disponibilidad de la información y los recursos críticos.",
+"Sustituir las políticas de control de acceso, eliminar las copias de seguridad y desactivar los cortafuegos.",
+"Aumentar el tamaño de los archivos en tránsito, reducir la velocidad de las redes y evitar el cumplimiento normativo.",
+"Limitar la protección únicamente a los correos electrónicos promocionales sin cubrir infraestructuras críticas ni datos personales."
+],
+"correct_answer": "Asegurar la integridad, proteger la confidencialidad y preservar la disponibilidad de la información y los recursos críticos.",
+"explanation": "El temario establece que el propósito primordial de la ciberseguridad es triple: asegurar la integridad (información correcta y sin alteraciones), proteger la confidencialidad (acceso restringido a personas autorizadas) y preservar la disponibilidad (acceso oportuno para usuarios legítimos).",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 10,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q11",
+"type": "single_choice",
+"question": "¿En qué consiste un ataque de Man-in-the-Middle (MitM) según el temario?",
+"options": [
+"En la interceptación y posible alteración no autorizada de la comunicación entre dos partes sin su conocimiento, por ejemplo en redes Wi-Fi públicas inseguras.",
+"En la inundación de un sistema o red con tráfico masivo desde múltiples equipos comprometidos para dejarlo inaccesible.",
+"En el uso no autorizado de los recursos informáticos de la víctima para minar criptomonedas.",
+"En el escaneo periódico de archivos locales para eliminar virus o troyanos detectados."
+],
+"correct_answer": "En la interceptación y posible alteración no autorizada de la comunicación entre dos partes sin su conocimiento, por ejemplo en redes Wi-Fi públicas inseguras.",
+"explanation": "El temario define los ataques Man-in-the-Middle (MitM) como aquellos en los que un agente malicioso intercepta y posiblemente altera la comunicación entre dos partes sin su conocimiento, lo cual puede ocurrir en redes inseguras como las Wi-Fi públicas.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 11,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q12",
+"type": "single_choice",
+"question": "En el caso práctico de BK Systems sobre el desarrollo de productos y servicios, ¿qué propone Vindio respecto a la ciberseguridad?",
+"options": [
+"Incorporar características de seguridad avanzadas directamente en el diseño de los productos, utilizando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+"Retrasar la seguridad hasta después de lanzar los productos al mercado para priorizar la rapidez de comercialización sin cifrado.",
+"Centralizar los pedidos personalizados en línea sin proteger las comunicaciones de los dispositivos conectados.",
+"Sustituir los protocolos seguros por redes abiertas para facilitar el intercambio de datos sin restricciones."
+],
+"correct_answer": "Incorporar características de seguridad avanzadas directamente en el diseño de los productos, utilizando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+"explanation": "En el caso práctico de BK Systems (apartado 3), Vindio propone incorporar características de seguridad avanzadas directamente en el diseño de los productos, empleando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 12,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q13",
+"type": "single_choice",
+"question": "¿Cuál es uno de los desafíos ambientales asociados al crecimiento de las THD señalados en el temario?",
+"options": [
+"El aumento de la demanda energética —especialmente en centros de datos por servidores y refrigeración—, la presión sobre recursos naturales no renovables y la generación de residuos electrónicos difíciles de gestionar.",
+"La imposibilidad de utilizar sensores IoT para optimizar el consumo energético en edificios o cadenas de suministro.",
+"La reducción total de residuos electrónicos sin necesidad de programas de reciclaje, reacondicionamiento o prolongación de la vida útil.",
+"La eliminación de cualquier impacto ambiental derivado de la fabricación de componentes electrónicos."
+],
+"correct_answer": "El aumento de la demanda energética —especialmente en centros de datos por servidores y refrigeración—, la presión sobre recursos naturales no renovables y la generación de residuos electrónicos difíciles de gestionar.",
+"explanation": "El temario expone que el aumento de dispositivos conectados y servicios en la nube incrementa la demanda energética (especialmente en centros de datos por servidores y refrigeración), presiona sobre recursos naturales no renovables y genera residuos electrónicos difíciles de reciclar y gestionar.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 13,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q14",
+"type": "single_choice",
+"question": "En el proceso de tres pasos para explorar nuevos mercados con Big Data e IA, ¿qué ocurre en el segundo paso?",
+"options": [
+"Se aplican algoritmos de IA y técnicas de Machine Learning a los datos recopilados para descubrir insights, identificando patrones, tendencias y preferencias ocultas.",
+"Se recolectan por primera vez los volúmenes masivos de datos desde redes sociales, transacciones en línea y dispositivos IoT.",
+"Se fabrican y distribuyen físicamente los productos sin analizar el comportamiento ni las preferencias de los usuarios.",
+"Se desactivan los sistemas de recomendación personalizados para mostrar siempre el mismo catálogo genérico."
+],
+"correct_answer": "Se aplican algoritmos de IA y técnicas de Machine Learning a los datos recopilados para descubrir insights, identificando patrones, tendencias y preferencias ocultas.",
+"explanation": "El temario detalla que el primer paso es la recolección y análisis de datos masivos, el segundo es la aplicación de algoritmos de IA y Machine Learning para descubrir insights (patrones, tendencias y preferencias ocultas) y el tercero es el desarrollo de productos y servicios personalizados.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 14,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q15",
+"type": "single_choice",
+"question": "¿Cuál es el primer paso de la metodología para elaborar informes sobre la integración de THD según el temario?",
+"options": [
+"La definición de objetivos, identificando claramente los propósitos del informe (como evaluar eficiencia operativa, impacto competitivo o sostenibilidad).",
+"La presentación del informe final en un panel interactivo antes de analizar los datos.",
+"La recolección de datos desde sensores, sistemas IT y feedback de clientes como actividad inicial obligatoria.",
+"La aplicación de análisis de regresión y cluster sin haber establecido previamente qué se desea medir."
+],
+"correct_answer": "La definición de objetivos, identificando claramente los propósitos del informe (como evaluar eficiencia operativa, impacto competitivo o sostenibilidad).",
+"explanation": "El temario establece que el primer paso en la metodología de elaboración de informes es la definición de objetivos (identificar propósitos como eficiencia operativa, competitividad o sostenibilidad), seguido por recolección de datos, análisis de datos, evaluación de resultados, recomendaciones y presentación de informes.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 15,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "tema2_dasp_q16",
+"type": "single_choice",
+"question": "¿Cuál de los siguientes ejes forma parte de la preparación estratégica para la era digital descrita en el temario?",
+"options": [
+"El fortalecimiento de la seguridad cibernética (incluyendo marcos como Zero Trust y cifrado), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+"La reducción de la formación continua de los empleados para centrarse únicamente en la compra de hardware obsoleto.",
+"La confianza automática en todos los dispositivos internos sin verificar su identidad ni autorización.",
+"La separación total entre la estrategia tecnológica y las consideraciones éticas, ambientales y de equidad en el acceso."
+],
+"correct_answer": "El fortalecimiento de la seguridad cibernética (incluyendo marcos como Zero Trust y cifrado), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+"explanation": "En el apartado 5 (Preparación estratégica para la era digital), el temario indica que las organizaciones deben adoptar un enfoque estratégico basado en el fortalecimiento de la seguridad cibernética (como Zero Trust y encriptación), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+"meta": {
+"tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+"original_question_number": 16,
+"correct_letter": "A"
+},
+"correct_index": 0
+}
+
+
+  ]
+}
