@@ -31,4 +31,4 @@ This repository implements the standardized architecture of the organization:
 
 ## 🚀 Live Demo
 
-🔗 https://devquiz-hub.github.io/quiz-dasp/
+🔗 https://devquiz-hub.github.io/quiz-dspa/
