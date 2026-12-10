@@ -858,7 +858,7 @@
 {
 "id": "tema2_dasp_q6",
 "type": "single_choice",
-"question": "¿Por qué señala el temario que el sesgo de la "estandarización" en la inteligencia artificial resulta especialmente peligroso?",
+"question": "¿Por qué señala el temario que el sesgo de la estandarización en la inteligencia artificial resulta especialmente peligroso?",
 "options": [
 "Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
 "Porque impide que los sistemas de IA procesen lenguaje natural o reconozcan imágenes médicas.",
