@@ -877,7 +877,7 @@
 {
 "id": "tema2_dasp_q7",
 "type": "single_choice",
-"question": "¿Qué representa la "Veracidad" dentro de las "5 Vs" del Big Data?",
+"question": "¿Qué representa la Veracidad dentro de las 5 Vs del Big Data?",
 "options": [
 "La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
 "La cantidad masiva de datos generados de forma continua por redes sociales, transacciones o sensores.",
@@ -885,7 +885,7 @@
 "La diversidad de formatos en los que llegan los datos, como textos, imágenes, vídeos o registros de sensores."
 ],
 "correct_answer": "La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
-"explanation": "Dentro de las "5 Vs" del Big Data (Volumen, Velocidad, Variedad, Veracidad y Valor), el temario define la veracidad como la variabilidad en la calidad y precisión de los datos, planteando el reto de verificar su fiabilidad antes de usarlos para tomar decisiones.",
+"explanation": "Dentro de las 5 Vs del Big Data (Volumen, Velocidad, Variedad, Veracidad y Valor), el temario define la veracidad como la variabilidad en la calidad y precisión de los datos, planteando el reto de verificar su fiabilidad antes de usarlos para tomar decisiones.",
 "meta": {
 "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
 "original_question_number": 7,
